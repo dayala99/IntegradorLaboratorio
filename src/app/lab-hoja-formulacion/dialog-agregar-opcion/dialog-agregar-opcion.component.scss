@@ -1,0 +1,290 @@
+.agregar-opcion-container {
+  padding: 2rem;
+  background-color: #f9f9fb;
+  font-family: 'Segoe UI', sans-serif;
+
+  h2 {
+    font-size: 1.5rem;
+    font-weight: 600;
+    margin-bottom: 2rem;
+    color: #2c3e50;
+  }
+
+  section {
+    margin-bottom: 2rem;
+
+    h3 {
+      font-size: 1.2rem;
+      font-weight: 600;
+      margin-bottom: 1rem;
+      color: #34495e;
+    }
+  }
+
+  .selector-botones-wrapper {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  flex-wrap: wrap;
+  margin-bottom: 2rem;
+  gap: 4rem; 
+
+  .selector-agregar {
+    display: flex;
+    align-items: center;
+    gap: 1rem;
+    flex: 1;
+    min-width: 300px;
+
+    mat-form-field {
+      width: 100%;
+    }
+
+    button {
+      min-width: 120px;
+      font-weight: 500;
+      border-radius: 6px;
+      text-transform: none;
+      box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+    }
+  }
+
+  .botones-column {
+    display: flex;
+    flex-direction: column;
+    gap: 0.75rem;
+    min-width: 180px;
+
+    button {
+      min-width: 160px;
+      font-weight: 500;
+      border-radius: 6px;
+      text-transform: none;
+      box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+    }
+  }
+}
+
+.colorantes-section {
+  margin-bottom: 2rem;
+
+  h3 {
+    font-size: 1.1rem;
+    font-weight: 600;
+    margin-bottom: 0.75rem;
+    color: #34495e;
+  }
+
+  .colorantes-scroll-wrapper {
+    max-height: 250px;
+    overflow-y: auto;
+    padding-right: 0.5rem;
+  }
+
+  .colorantes-grid {
+    display: grid;
+    grid-template-columns: 1fr 2fr 1fr 2fr 1fr 1fr;
+    gap: 0.5rem;
+    align-items: center;
+    font-size: 0.85rem;
+
+    .colorante-header {
+      font-weight: 600;
+      background-color: #e3eaf2;
+      padding: 0.4rem;
+      text-align: center;
+      border-radius: 4px;
+      color: #2c3e50;
+      font-size: 0.9rem;
+    }
+
+    .colorante-cell {
+      background-color: #ffffff;
+      padding: 0.4rem;
+      text-align: center;
+      border-radius: 4px;
+      box-shadow: 0 1px 2px rgba(0, 0, 0, 0.04);
+      font-size: 0.85rem;
+      color: #34495e;
+
+      &.codigo {
+        font-weight: 500;
+        font-size: 0.8rem;
+      }
+
+      &.ajuste {
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        gap: 0.3rem;
+
+        input {
+          width: 60px;
+          font-size: 0.8rem;
+          padding: 2px 4px;
+          text-align: right;
+        }
+
+        button {
+          min-width: 24px;
+          height: 24px;
+          font-size: 0.75rem;
+          padding: 0;
+        }
+      }
+
+      &.accion {
+        button {
+          font-size: 0.75rem;
+          padding: 0.2rem 0.4rem;
+          min-width: 28px;
+          height: 28px;
+        }
+
+        mat-icon {
+          font-size: 16px;
+        }
+      }
+    }
+  }
+}
+
+.seccion-doble {
+  display: flex;
+  gap: 2rem;
+  flex-wrap: wrap;
+  margin-bottom: 2rem;
+
+  section {
+    flex: 1;
+    min-width: 280px;
+
+    h3 {
+      font-size: 1.2rem;
+      font-weight: 600;
+      margin-bottom: 1rem;
+      color: #34495e;
+    }
+  }
+
+  .quimico-grid-header, .quimico-row {
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr;
+    align-items: center;
+    gap: 1rem;
+  }
+
+  .col-nombre, .col-gr, .col-porcentaje {
+    display: flex;
+    align-items: center;
+  }
+    .nombre {
+      width: 150px;
+      font-weight: 500;
+      color: #2c3e50;
+    }
+
+    mat-form-field {
+      flex: 1;
+    }
+  }
+
+  .datos-section mat-form-field {
+    width: 100%;
+    margin-bottom: 1rem;
+  }
+}
+
+.tipo-formulacion-wrapper {
+  margin-bottom: 2rem;
+
+  mat-form-field {
+    width: 100%;
+    max-width: 400px;
+  }
+
+  @media (max-width: 768px) {
+    mat-form-field {
+      max-width: 100%;
+    }
+  }
+}
+
+
+.colorantes-total {
+  margin-top: 1rem;
+  font-size: 1.1rem;
+  text-align: right;
+  padding-right: 1rem;
+}
+
+.colorante-inicial {
+  text-align: center;
+}
+
+.colorante-final {
+  text-align: center;
+}
+
+.casillaAjuste {
+  width: 90px !important;
+  text-align: center !important;
+}
+
+.spinner-wrapper {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  height: 100vh;
+}
+
+.spinner-text {
+  color: white;
+  font-size: 1.2rem;
+  margin-bottom: 30px;
+  text-align: center;
+}
+
+
+.loader {
+  width: 24px;
+  height: 80px;
+  display: block;
+  margin: 35px auto 0;
+  border: 1px solid #FFF;
+  border-radius: 0 0 50px 50px;
+  position: relative;
+  box-shadow: 0px 0px #FF3D00 inset;
+  background-image: linear-gradient(#FF3D00 100px, transparent 0);
+  background-position: 0px 0px;
+  background-size: 22px 80px;
+  background-repeat: no-repeat;
+  box-sizing: border-box;
+  animation: animloader 6s linear infinite;
+}
+
+.loader::after {
+  content: '';
+  box-sizing: border-box;
+  top: -6px;
+  left: 50%;
+  transform: translateX(-50%);
+  position: absolute;
+  border: 1px solid #FFF;
+  border-radius: 50%;
+  width: 28px;
+  height: 6px;
+}
+
+.loader::before {
+  content: '';
+  box-sizing: border-box;
+  left: 0;
+  bottom: -4px;
+  border-radius: 50%;
+  position: absolute;
+  width: 6px;
+  height: 6px;
+  animation: animloader1 6s linear infinite;
+}
